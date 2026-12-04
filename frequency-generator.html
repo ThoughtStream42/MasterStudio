@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Frequency & Brainwave Generator</title>
+<title>SoundStream42 | Frequency & Brainwave Generator</title>
 <style>
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -199,9 +199,9 @@
     .grid-3 {grid-template-columns:repeat(3,minmax(0,1fr));}
     canvas {height:clamp(200px,45vw,340px);}
   }
-</style>
+</style><style id="soundstream-nav-style">#soundstream-nav{box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;padding:10px;margin:0 auto 16px;width:100%;max-width:1440px;background:linear-gradient(145deg,#202d37,#10171d);border:1px solid #40535f;border-radius:10px;font:600 12px/1.3 system-ui,sans-serif;letter-spacing:0}#soundstream-nav a{display:block;text-decoration:none;color:#b9cbd4;padding:8px 10px;border:1px solid #3b4b56;border-radius:6px;background:#121c24;white-space:nowrap}#soundstream-nav a:hover,#soundstream-nav a:focus-visible,#soundstream-nav a[aria-current="page"]{color:#76f4db;border-color:#53cdbb;background:#183b3c}#soundstream-nav a:focus-visible{outline:2px solid #76f4db;outline-offset:2px}@media(max-width:600px){#soundstream-nav{gap:4px;padding:6px}#soundstream-nav a{font-size:11px;padding:7px}}</style>
 </head>
-<body><style id="studio-nav-style">.studio-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;max-width:1100px;margin:0 auto 16px;padding:10px;font:600 12px system-ui;box-sizing:border-box}.studio-nav a{display:inline-block;text-decoration:none;color:#70f1d2;background:linear-gradient(145deg,#26333e,#111923);border:1px solid #465766;border-radius:7px;padding:9px 12px}.studio-nav a:hover,.studio-nav a:focus-visible{border-color:#70f1d2;box-shadow:0 0 10px #70f1d244}.studio-nav a[aria-current=page]{color:#e3eaf1;border-color:#70f1d2}</style><nav class="studio-nav" aria-label="Sound Studio navigation"><a href="index.html">← Sound Studio</a><a href="mini-keys.html">Mini Keys</a><a href="singing-bowl.html">Singing Bowl</a><a href="handpan.html">Handpan</a><a href="frequency-generator.html" aria-current="page">Frequency Lab</a></nav>
+<body><style id="studio-nav-style">.studio-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;max-width:1100px;margin:0 auto 16px;padding:10px;font:600 12px system-ui;box-sizing:border-box}.studio-nav a{display:inline-block;text-decoration:none;color:#70f1d2;background:linear-gradient(145deg,#26333e,#111923);border:1px solid #465766;border-radius:7px;padding:9px 12px}.studio-nav a:hover,.studio-nav a:focus-visible{border-color:#70f1d2;box-shadow:0 0 10px #70f1d244}.studio-nav a[aria-current=page]{color:#e3eaf1;border-color:#70f1d2}</style><nav id="soundstream-nav" aria-label="SoundStream42 navigation"><a href="index.html">Home</a><a href="mini-keys.html">Mini Keys</a><a href="singing-bowl.html">Singing Bowl</a><a href="handpan.html">Handpan</a><a href="frequency-generator.html" aria-current="page">Frequency Lab</a><a href="cymatics.html">Cymatics</a><a href="ambient-mixer.html">Ambient Mixer</a><a href="kalimba.html">Kalimba</a><a href="tibetan-gong.html">Tibetan Gong</a><a href="audio-visualizer.html">Audio Visualizer</a><a href="master-studio.html">Master Studio</a></nav>
 <div class="card">
   <div class="app-header"><h1>Frequency & Brainwave Generator</h1><button type="button" id="fullscreenBtn" aria-pressed="false">⛶ Fullscreen</button></div><div id="fullscreenStatus" role="status"></div>
   <p class="sub">Binaural beats, 3-wave interference fields & ambient soundscapes</p>
@@ -520,5 +520,5 @@
     fullscreenBtn.setAttribute('aria-pressed',String(active));
   });
 </script>
-<div id="soundstream-copyright" role="contentinfo" style="display:block;box-sizing:border-box;width:100%;clear:both;flex-shrink:0;text-align:center;padding:18px 10px;margin-top:18px;border-top:1px solid rgba(128,160,170,.25);color:#a4b1ba;font:12px/1.5 system-ui,sans-serif;letter-spacing:.5px;background:#10171d;">(c) ThoughtStream42 2026 v0.9.0 Beta</div>
+<div id="soundstream-copyright" role="contentinfo" style="display:block;box-sizing:border-box;width:100%;clear:both;flex-shrink:0;text-align:center;padding:18px 10px;margin-top:18px;border-top:1px solid rgba(128,160,170,.25);color:#a4b1ba;font:12px/1.5 system-ui,sans-serif;letter-spacing:.5px;background:#10171d;"><div>© 2026 ThoughtStream42. All rights reserved.</div><div>SoundStream42 v0.9.0 Beta</div><div style="font-size:11px;margin-top:3px;">Designed and developed by ThoughtStream42 with AI assistance.</div></div>
 </body></html>
